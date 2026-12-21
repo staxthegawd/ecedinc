@@ -1,0 +1,135 @@
+# East Coast Electronics & Data (ECED Inc.)
+
+> AS9120B / ISO 9001:2015 certified Woman-Owned Small Business (WOSB) distributor of military, aerospace, and commercial electronic components, connectors, IC's, wire, and cable since 1993.
+
+- **Legal Name:** East Coast Electronics & Data, Inc. (ECED Inc.)
+- **Tagline:** A Woman Owned Company With Integrity!
+- **Founded:** 1993 (40+ years combined industry experience)
+- **Headquarters:** 118 Switzgable Drive, Brodheadsville, PA 18322, United States
+- **Phone:** 570-992-1111
+- **Primary Sales Email:** joann@ecedinc.com (CC: matt@ecedinc.com)
+- **Website:** https://www.ecedinc.com
+- **Official 1-Page Printable Line Card:** https://www.ecedinc.com/line-card
+- **AS9120B / ISO 9001:2015 Certificate (PDF):** https://www.ecedinc.com/AS-Certificate-2023.pdf
+
+## Key Pages
+
+- [Home & Full Interactive Capabilities Catalog](https://www.ecedinc.com/): Company background, certifications, searchable catalog of 21 product categories, 37 manufacturers, 33 military specifications, 6 value-added services, PO Quality Agreement (`ECED1`–`ECED14`), Terms & Conditions of Sale, leadership contacts, and Request a Quote (with Excel/CSV bulk BOM import).
+- [Official 1-Page Line Card](https://www.ecedinc.com/line-card): Print-optimized executive line card listing all ECED categories, services, manufacturers, MIL-SPECs, certifications, and office details.
+- [AS9120B / ISO 9001:2015 Quality Certificate](https://www.ecedinc.com/AS-Certificate-2023.pdf): Official downloadable certification document.
+
+## Certifications & Compliance
+
+- **AS9120B / ISO 9001:2015:** Certified aerospace stockist distributor quality management system with full lot traceability and strict supplier evaluation.
+- **GIDEP Member:** Active Government-Industry Data Exchange Program participant supporting counterfeit parts avoidance.
+- **RoHS Compliant:** Supplying RoHS-compliant electronic components, finishes, and material documentation.
+- **Woman-Owned Small Business (WOSB):** Supporting prime defense contractor small-business utilization goals since 1993.
+- **Trusted By Industry Leaders:** Boeing, ITT Industries, Northrop Grumman, Lockheed Martin, L3Harris.
+
+## Product Categories (21)
+
+- Adhesives & Tapes
+- Airbus Wire
+- Braid & Grounding
+- Cable Ties
+- Capacitors
+- Circuit Breakers
+- Connectors
+- Crystals
+- Custom Parts
+- Diodes
+- Fuses & Holders
+- Hardware
+- Lacing Tape
+- Relays
+- Semiconductors
+- Solder
+- Specialized Machined Parts
+- Switches
+- Terminals
+- Tubing & Sleeving
+- Wire and Cable
+
+## Authorized & Key Manufacturers (37)
+
+3M, Aero Connectors, Alco Switch, Alpha Wire, Amphenol, Belden, Bow Solder, Bussmann, Caplugs, General Cable, Glenair, Hellerman Tyton, Hewlett-Packard, Hi-Shear, International Wire, ITT Cannon, Joslyn Sunbank, Judd Wire, L.E.M USA, Leach, Littlefuse, National Wire & Cable, New England Electric, Nexans, Panduit, Parker Hannifin, Raychem (TE), Seastrom, Solitron Devices, Sumitomo, Switchcraft, Tensolite, Thermax/CDT, Tyco Electronics, Valphey Fisher, Western Filament, Zeus.
+
+## Military Specifications (5 Groups, 33 MIL-SPEC Standards)
+
+### Wire/Cable (13)
+- **M22759:** SAE AS22759 fluoropolymer-insulated aerospace hookup wire
+- **M27500:** NEMA WC 27500 shielded & jacketed multi-conductor airframe cable
+- **M81822:** Solderless wire-wrap solid conductor hookup wire
+- **BMS13:** Boeing Material Specification commercial & defense aircraft wire
+- **M81044:** Cross-linked polyalkene / PVDF lightweight airframe wire
+- **M16878:** High-temperature PTFE, FEP, and PVC electronic hookup wire
+- **M5086:** PVC / nylon-jacketed aircraft electrical hookup wire
+- **MIL-C-17/M17:** RF coaxial flexible and semi-rigid transmission line cables
+- **M24643:** Low-smoke zero-halogen naval shipboard power & signal cable
+- **MIL-C-915:** Naval shipboard power, control, and instrumentation cable
+- **QQW343:** Uninsulated copper, tinned, and silver-plated busbar & hookup wire
+- **QQB575:** A-A-59569 tubular and flat tinned/silver-plated copper EMI braid
+- **M25038:** High-temperature fire-zone resistant aircraft electrical wire
+
+### Sleeving (5)
+- **M23053:** SAE AMS-DTL-23053 heat-shrinkable electrical insulation tubing
+- **M22129:** Extruded polytetrafluoroethylene (PTFE) high-temp insulating tubing
+- **MIL-I-631:** Flexible synthetic resin (PVC) electrical insulating tubing
+- **MIL-I-7444:** Low-temperature flexible vinyl aerospace harness tubing
+- **M3190:** Coated braided fiberglass flexible electrical insulating sleeving
+
+### Tape, Lacing Cord, etc. (5)
+- **M43435:** Flat braided aerospace harness lacing tape and tying cord
+- **MIL-I-23594:** Pressure-sensitive PTFE high-temperature electrical insulation tape
+- **A-A-52080:** High-tenacity nylon flat braided lacing tape (waxed & silicone)
+- **A-A-52081:** Polyester (Dacron) flat braided harness lacing tape
+- **MIL-C-572:** Braided synthetic harness tying and lacing cord
+
+### Connectors (7)
+- **D38999:** MIL-DTL-38999 Series I–IV high-density circular aerospace connectors
+- **M39012:** MIL-PRF-39012 RF coaxial BNC, TNC, N, and SMA connectors
+- **M39029:** SAE AS39029 precision crimp removable pin & socket contacts
+- **M24308:** MIL-DTL-24308 miniature rack-and-panel D-Subminiature connectors
+- **M26482:** MIL-DTL-26482 bayonet-coupling miniature circular connectors
+- **MS3102:** MIL-DTL-5015 box-mount threaded circular receptacle connectors
+- **MS3470:** MIL-DTL-26482 Series II narrow-flange receptacle connectors
+
+### Capacitors (3)
+- **M39003:** MIL-PRF-39003 established-reliability solid electrolyte tantalum capacitors
+- **M39006:** MIL-PRF-39006 wet-slug non-solid electrolyte tantalum capacitors
+- **M39014:** MIL-PRF-39014 established-reliability fixed ceramic dielectric capacitors
+
+## Value-Added Services (6)
+
+- **Cutting & Marking:** Cut-to-length wire, cable, and tubing with MIL-spec hot-stamp or laser identification marking.
+- **JIT Delivery:** Scheduled bonded stock releases aligned to production line cadence.
+- **Kanban:** Two-bin and automated consumption replenishment programs.
+- **Kitting:** Pre-bagged, labeled BOM-matched multi-part work-order kits.
+- **Respooling:** Precision wire and cable respooling to exact footage reels or small-lot production quantities.
+- **Testing:** Accredited third-party test-house counterfeit detection, electrical testing, re-certification, and device programming.
+
+## Quality Governance Summary (PO Quality Clauses ECED1–ECED14)
+
+- **ECED1:** Quality System per Purchase Agreement
+- **ECED2:** ISO 9001 Quality System Compliance
+- **ECED3:** Right of Access for Company and Customer Inspection/Test
+- **ECED4:** Advance Change Notification (supplier/sub-tier name, address, design, tooling, facilities, materials, processes)
+- **ECED5:** Full Lot, Serial, Date of Manufacture, Revision, and Raw-Material Traceability
+- **ECED6:** Documented Personnel Training
+- **ECED7:** Minimum 10-Year Quality Record Retention
+- **ECED8:** Company & Manufacturer Certificate of Conformance (plus test reports where applicable)
+- **ECED9:** Mandatory Notification of Non-Conforming Product
+- **ECED10:** Suspect/Counterfeit Parts Prevention Program per SAE AS5553
+- **ECED11:** Conflict-Free Sourcing (CFS compliant, DRC conflict-free)
+- **ECED12:** Export Control (Foreign person inspection/review requires MLA)
+- **ECED13:** DFAR Compliance where applicable
+- **ECED14:** Personnel Awareness (product/service conformity, product safety, ethical behavior)
+
+## Direct Contacts (Brodheadsville, PA)
+
+- **Main Office:** 118 Switzgable Drive, Brodheadsville, PA 18322, United States | Phone: 570-992-1111 | Email: joann@ecedinc.com
+- **JoAnn Cunningham** — President & Sales | 570-992-1111 | joann@ecedinc.com
+- **Dolores DePalma** — Sales Manager | 570-992-1111 | doloresp@ecedinc.com
+- **Norm Cunningham** — Vice President | 570-992-1111 | norm@ecedinc.com
+- **Helene Garneau** — Vice President of Operations & Sales | 570-992-1111 | helene@ecedinc.com
+- **Matt Cunningham** — Sales Support | 570-992-1111 | matt@ecedinc.com
