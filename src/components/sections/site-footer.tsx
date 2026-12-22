@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
@@ -25,6 +26,7 @@ const FOOTER_NAV_LINKS = [
 ] as const;
 
 export function SiteFooter() {
+  const pathname = usePathname();
   const [showBackToTop, setShowBackToTop] = useState(false);
 
   const currentYear = new Date().getFullYear();
@@ -64,7 +66,16 @@ export function SiteFooter() {
             <div className="space-y-4 lg:col-span-4">
               <Link
                 href="/"
-                aria-label={`${COMPANY_INFO.name} — Back to home`}
+                aria-label={`${COMPANY_INFO.name} — Back to top`}
+                onClick={(e) => {
+                  if (pathname === "/") {
+                    e.preventDefault();
+                    scrollToTop();
+                    if (window.location.hash) {
+                      window.history.replaceState(null, "", "/");
+                    }
+                  }
+                }}
                 className="inline-flex items-center rounded-md bg-background px-3 py-2 shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-sky"
               >
                 <Image
