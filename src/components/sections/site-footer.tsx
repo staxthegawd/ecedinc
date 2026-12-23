@@ -147,7 +147,7 @@ export function SiteFooter() {
                 <li>WOSB Since {COMPANY_INFO.foundedYear}</li>
                 <li className="pt-1">
                   <a
-                    href="/AS-Certificate-2023.pdf"
+                    href="/AS-Certificate-2026.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-xs font-semibold text-accent underline-offset-4 hover:underline focus-visible:rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-sky"

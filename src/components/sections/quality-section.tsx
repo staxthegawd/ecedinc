@@ -239,7 +239,7 @@ export function QualitySection() {
                     className="flex-1 bg-background text-foreground hover:bg-accent hover:text-accent-foreground"
                   >
                     <a
-                      href="/AS-Certificate-2023.pdf"
+                      href="/AS-Certificate-2026.pdf"
                       target="_blank"
                       rel="noopener noreferrer"
                     >

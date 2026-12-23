@@ -209,7 +209,7 @@ export const CERTIFICATIONS: readonly Certification[] = [
       { src: "/images/as9120.png", alt: "AS9120B Certification Logo" },
       { src: "/images/9001.png", alt: "ISO 9001:2015 Certification Logo" },
     ],
-    certificatePdfUrl: "/AS-Certificate-2023.pdf",
+    certificatePdfUrl: "/AS-Certificate-2026.pdf",
     certificateLabel: "View Certificate (PDF)",
   },
   {

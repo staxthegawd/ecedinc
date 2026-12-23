@@ -10,13 +10,13 @@
 - **Primary Sales Email:** joann@ecedinc.com (CC: matt@ecedinc.com)
 - **Website:** https://www.ecedinc.com
 - **Official 1-Page Printable Line Card:** https://www.ecedinc.com/line-card
-- **AS9120B / ISO 9001:2015 Certificate (PDF):** https://www.ecedinc.com/AS-Certificate-2023.pdf
+- **AS9120B / ISO 9001:2015 Certificate (PDF):** https://www.ecedinc.com/AS-Certificate-2026.pdf
 
 ## Key Pages
 
 - [Home & Full Interactive Capabilities Catalog](https://www.ecedinc.com/): Company background, certifications, searchable catalog of 21 product categories, 37 manufacturers, 33 military specifications, 6 value-added services, PO Quality Agreement (`ECED1`–`ECED14`), Terms & Conditions of Sale, leadership contacts, and Request a Quote (with Excel/CSV bulk BOM import).
 - [Official 1-Page Line Card](https://www.ecedinc.com/line-card): Print-optimized executive line card listing all ECED categories, services, manufacturers, MIL-SPECs, certifications, and office details.
-- [AS9120B / ISO 9001:2015 Quality Certificate](https://www.ecedinc.com/AS-Certificate-2023.pdf): Official downloadable certification document.
+- [AS9120B / ISO 9001:2015 Quality Certificate](https://www.ecedinc.com/AS-Certificate-2026.pdf): Official downloadable certification document.
 
 ## Certifications & Compliance
 

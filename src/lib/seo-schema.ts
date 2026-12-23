@@ -66,7 +66,7 @@ export function buildHomePageJsonLd() {
       credentialCategory: "Aerospace Quality Management System Certification",
       description:
         "Quality management requirements for aviation, space, and defense stockist distributors.",
-      url: `${SITE_URL}/AS-Certificate-2023.pdf`,
+      url: `${SITE_URL}/AS-Certificate-2026.pdf`,
     },
     {
       "@type": "EducationalOccupationalCredential",
@@ -74,7 +74,7 @@ export function buildHomePageJsonLd() {
       credentialCategory: "Quality Management System Certification",
       description:
         "International quality management standard with strict vendor evaluation and lot traceability.",
-      url: `${SITE_URL}/AS-Certificate-2023.pdf`,
+      url: `${SITE_URL}/AS-Certificate-2026.pdf`,
     },
     {
       "@type": "EducationalOccupationalCredential",
@@ -172,7 +172,7 @@ export function buildHomePageJsonLd() {
       question:
         "Is East Coast Electronics & Data (ECED Inc.) AS9120B and ISO 9001:2015 certified?",
       answer:
-        "Yes. ECED Inc. maintains AS9120B and ISO 9001:2015 quality management system certification for aerospace, military, and commercial electronic component distribution. Buyers can view or download our official certificate directly at https://www.ecedinc.com/AS-Certificate-2023.pdf.",
+        "Yes. ECED Inc. maintains AS9120B and ISO 9001:2015 quality management system certification for aerospace, military, and commercial electronic component distribution. Buyers can view or download our official certificate directly at https://www.ecedinc.com/AS-Certificate-2026.pdf.",
     },
     {
       question:

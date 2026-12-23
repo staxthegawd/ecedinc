@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${SITE_URL}/AS-Certificate-2023.pdf`,
+      url: `${SITE_URL}/AS-Certificate-2026.pdf`,
       lastModified,
       changeFrequency: "yearly",
       priority: 0.7,
