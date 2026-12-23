@@ -27,6 +27,7 @@ yarn-error.log*
 # local shortcuts / scratch
 *.lnk
 INDEX TEST.txt
+/signatures/
 
 # legacy static reference files at repo root (copies live in /public)
 /index.html
